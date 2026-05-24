@@ -11,7 +11,6 @@ const headers = {
   "user-agent": userAgent,
   accept: "application/json, text/plain, */*",
   "accept-language": "zh-CN,zh;q=0.9,en;q=0.8",
-  "accept-encoding": "gzip, deflate, br",
   origin: "https://www.douyin.com",
   referer: "https://www.douyin.com/",
 };
@@ -750,7 +749,7 @@ async function getMediaSource(musicItem, quality) {
 module.exports = {
   platform: "抖音",
   appVersion: ">=0.0",
-  version: "0.0.13",
+  version: "0.0.14",
   author: "Codex",
   srcUrl:
     "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/douyin/index.js",

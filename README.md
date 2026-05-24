@@ -38,5 +38,5 @@ https://github.com/gxy179/musicfree-douyin-plugin/raw/main/douyin/index.js
 ## 当前版本
 
 ```text
-0.0.13
+0.0.14
 ```
