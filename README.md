@@ -6,16 +6,16 @@
 
 ## 插件地址
 
-手机 MusicFree 从网络安装插件时，填写下面的地址：
+电脑端或能完整填写 cURL/Cookie 的环境，继续使用原插件：
 
 ```text
 https://raw.githubusercontent.com/gxy179/musicfree-douyin-plugin/main/douyin/index.js
 ```
 
-如果上面的 raw 地址访问不稳定，可以尝试：
+手机端推荐使用代理版插件：
 
 ```text
-https://github.com/gxy179/musicfree-douyin-plugin/raw/main/douyin/index.js
+https://raw.githubusercontent.com/gxy179/musicfree-douyin-plugin/main/douyin-proxy/index.js
 ```
 
 ## 使用说明
@@ -35,8 +35,24 @@ https://github.com/gxy179/musicfree-douyin-plugin/raw/main/douyin/index.js
 - 抖音接口有风控和签名校验，Cookie、`msToken`、`a_bogus` 过期后需要重新复制。
 - 本插件只处理公开可访问的视频内容，不绕过登录、私密、付费或受限制内容。
 
+## 手机代理版
+
+如果手机版 MusicFree 读取超长 Cookie 不完整，使用代理版：
+
+1. 在电脑运行 `douyin-proxy-api/server.js`。
+2. 用 Cloudflare Tunnel 暴露本地服务。
+3. 手机安装 `douyin-proxy/index.js`。
+4. 在插件变量里填写 `proxyUrl`。
+
+详细说明见：
+
+```text
+douyin-proxy-api/README.md
+```
+
 ## 当前版本
 
 ```text
-0.0.14
+原插件：0.0.14
+代理插件：0.0.1
 ```
